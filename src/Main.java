@@ -1,0 +1,32 @@
+import java.util.Scanner;
+
+public class Main {
+    void main() {
+        Scanner scanner = new Scanner(System.in);
+        boolean programmetKors = true;
+
+        while (programmetKors) {
+            visaMeny();
+            String val = scanner.nextLine().trim();
+
+            switch (val) {
+                case "1" -> IO.println("Du valde att lägga till en kontakt.");
+                case "2" -> IO.println("Du valde att visa alla kontakter.");
+                case "0" -> programmetKors = false;
+                default -> IO.println("Okänt menyval. Välj 1, 2 eller 0.");
+            }
+        }
+
+        IO.println("Programmet avslutas.");
+        scanner.close();
+    }
+
+    void visaMeny() {
+        IO.println("");
+        IO.println("=== Kontaktbok ===");
+        IO.println("1. Lägg till kontakt");
+        IO.println("2. Visa alla kontakter");
+        IO.println("0. Avsluta");
+        IO.print("Ditt val: ");
+    }
+}
