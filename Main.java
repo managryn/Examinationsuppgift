@@ -14,7 +14,7 @@ public class Main {
 
             switch (val) {
                 case "1" -> laggTillKontakt(scanner);
-                case "2" -> IO.println("Du valde att visa alla kontakter.");
+                case "2" -> visaAllaKontakter();
                 case "0" -> programmetKors = false;
                 default -> IO.println("Okänt menyval. Välj 1, 2 eller 0.");
             }
@@ -47,5 +47,16 @@ public class Main {
         kontakter.add(kontakt);
 
         IO.println("Kontakten har lagts till.");
+    }
+
+    void visaAllaKontakter() {
+        IO.println("=== Alla kontakter ===");
+
+        for (Contact kontakt : kontakter) {
+            IO.println("Namn: " + kontakt.getNamn());
+            IO.println("E-post: " + kontakt.getEpost());
+            IO.println("Telefonnummer: " + kontakt.getTelefonnummer());
+            IO.println("--------------------");
+        }
     }
 }
