@@ -13,7 +13,7 @@ public class Main {
             String val = scanner.nextLine().trim();
 
             switch (val) {
-                case "1" -> IO.println("Du valde att lägga till en kontakt.");
+                case "1" -> laggTillKontakt(scanner);
                 case "2" -> IO.println("Du valde att visa alla kontakter.");
                 case "0" -> programmetKors = false;
                 default -> IO.println("Okänt menyval. Välj 1, 2 eller 0.");
@@ -31,5 +31,21 @@ public class Main {
         IO.println("2. Visa alla kontakter");
         IO.println("0. Avsluta");
         IO.print("Ditt val: ");
+    }
+
+    void laggTillKontakt(Scanner scanner) {
+        IO.print("Ange namn: ");
+        String namn = scanner.nextLine().trim();
+
+        IO.print("Ange e-postadress: ");
+        String epost = scanner.nextLine().trim();
+
+        IO.print("Ange telefonnummer: ");
+        String telefonnummer = scanner.nextLine().trim();
+
+        Contact kontakt = new Contact(namn, epost, telefonnummer);
+        kontakter.add(kontakt);
+
+        IO.println("Kontakten har lagts till.");
     }
 }
