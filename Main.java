@@ -1,6 +1,9 @@
 import java.util.Scanner;
+import java.util.ArrayList;
 
 public class Main {
+    private ArrayList<Contact> kontakter = new ArrayList<>();
+
     void main() {
         Scanner scanner = new Scanner(System.in);
         boolean programmetKors = true;
