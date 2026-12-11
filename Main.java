@@ -50,14 +50,6 @@ public class Main {
             namn = scanner.nextLine().trim();
         }
 
-        // Om namnet är tomt eller bara innehåller blanktecken får användaren
-        // försöka igen. Loopen fortsätter tills det finns ett namn att spara.
-        while (namn.isBlank()) {
-            IO.println("Namnet får inte vara tomt.");
-            IO.print("Ange namn igen: ");
-            namn = scanner.nextLine().trim();
-        }
-
         // läser in epost och telefon som text så att t.ex. landskoder kan användas +46, string behövs för +
         IO.print("Ange e-postadress: ");
         String epost = scanner.nextLine().trim();
