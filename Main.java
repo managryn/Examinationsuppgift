@@ -73,7 +73,6 @@ public class Main {
     }
 
     void visaAllaKontakter() {
-        // om listan är tom avslutar return metoden direkt efter meddelandet
         if (kontakter.isEmpty()) {
             IO.println("Det finns inga sparade kontakter.");
             return;
@@ -81,8 +80,6 @@ public class Main {
 
         IO.println("=== Alla kontakter ===");
 
-        // går igenom en kontakt i taget och hämtar uppgifterna med get-metoderna
-        // strecken är endast för det visuella
         for (Contact kontakt : kontakter) {
             IO.println("Namn: " + kontakt.getNamn());
             IO.println("E-post: " + kontakt.getEpost());
@@ -90,4 +87,5 @@ public class Main {
             IO.println("--------------------");
         }
     }
+
 }
