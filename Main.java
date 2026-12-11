@@ -37,6 +37,12 @@ public class Main {
         IO.print("Ange namn: ");
         String namn = scanner.nextLine().trim();
 
+        while (namn.isBlank()) {
+            IO.println("Namnet får inte vara tomt.");
+            IO.print("Ange namn igen: ");
+            namn = scanner.nextLine().trim();
+        }
+
         IO.print("Ange e-postadress: ");
         String epost = scanner.nextLine().trim();
 
@@ -50,6 +56,11 @@ public class Main {
     }
 
     void visaAllaKontakter() {
+        if (kontakter.isEmpty()) {
+            IO.println("Det finns inga sparade kontakter.");
+            return;
+        }
+
         IO.println("=== Alla kontakter ===");
 
         for (Contact kontakt : kontakter) {
